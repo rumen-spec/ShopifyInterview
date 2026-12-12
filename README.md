@@ -1,12 +1,14 @@
-Movie Theatre Booking System
-Summary
-Create a simple application that simulates a movie theatre ticket booking system. The system allows users to view available movies and showtimes, select seats, book tickets, and cancel reservations.
+**README: Package Locker Pickup System**
 
-Requirements
-The application should include:
+A retailer wants a simple in-memory system to manage smart parcel lockers at a pickup location.
 
-A Movie class with attributes such as title, duration, and available showtimes.
-A Theatre class that manages multiple screens, each with a seating layout (rows and columns).
-Implement a method to display available seats for a specific showtime (use a simple grid representation).
-Provide functionality to book seats, ensuring that already-booked seats cannot be booked again.
-Allow users to cancel bookings and make those seats available again.
+**Requirements:**
+- Lockers come in sizes: `SMALL`, `MEDIUM`, `LARGE`
+- Each package has a size requirement, and must be assigned to a locker of that size or larger (assign the smallest fitting available locker)
+- When a package is assigned to a locker, generate a unique pickup code for the customer
+- A customer can retrieve their package by presenting the correct pickup code, which frees the locker for reuse
+- If no locker of sufficient size is available, the assignment should fail clearly
+- Keep it simple: no persistence, no external APIs, in-memory only
+- Primary concern: correctness (a locker should never be double-assigned, and a pickup code should only work once)
+
+Design the classes and core operations. Ambiguities are intentional, ask whatever you need before you start coding.
